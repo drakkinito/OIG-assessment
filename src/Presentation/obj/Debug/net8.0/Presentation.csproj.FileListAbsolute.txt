@@ -1,0 +1,17 @@
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\Presentation.csproj.AssemblyReference.cache
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\Presentation.GeneratedMSBuildEditorConfig.editorconfig
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\Presentation.AssemblyInfoInputs.cache
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\Presentation.AssemblyInfo.cs
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\Presentation.csproj.CoreCompileInputs.cache
+C:\src\UserManagement\src\Presentation\bin\Debug\net8.0\Presentation.deps.json
+C:\src\UserManagement\src\Presentation\bin\Debug\net8.0\Presentation.dll
+C:\src\UserManagement\src\Presentation\bin\Debug\net8.0\Presentation.pdb
+C:\src\UserManagement\src\Presentation\bin\Debug\net8.0\Application.dll
+C:\src\UserManagement\src\Presentation\bin\Debug\net8.0\Domain.dll
+C:\src\UserManagement\src\Presentation\bin\Debug\net8.0\Application.pdb
+C:\src\UserManagement\src\Presentation\bin\Debug\net8.0\Domain.pdb
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\Presenta.BC777DBE.Up2Date
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\Presentation.dll
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\refint\Presentation.dll
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\Presentation.pdb
+C:\src\UserManagement\src\Presentation\obj\Debug\net8.0\ref\Presentation.dll

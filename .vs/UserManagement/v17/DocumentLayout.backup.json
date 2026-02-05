@@ -1,0 +1,1320 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\src\\UserManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\queries\\getavailablebyorgidroles\\getavailablebyorgidrqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\queries\\getavailablebyorgidroles\\getavailablebyorgidrqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\queries\\getavailableroles\\getavailableroleshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\queries\\getavailableroles\\getavailableroleshandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\queries\\getavailableroles\\getavailablerolesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\queries\\getavailableroles\\getavailablerolesquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\createuser\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\createuser\\createusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\createuser\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\createuser\\createusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\createuser\\createusercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\createuser\\createusercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\deleteuser\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\deleteuser\\deleteusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\deleteuser\\deleteusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\deleteuser\\deleteusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\deleteuser\\deleteusercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\deleteuser\\deleteusercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\updateuser\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\updateuser\\updateusercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\updateuser\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\updateuser\\updateusercommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\commands\\updateuser\\updateusercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\commands\\updateuser\\updateusercommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\queries\\getuser\\getuserbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\queries\\getuser\\getuserbyidquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\queries\\getuser\\getuserbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\queries\\getuser\\getuserbyidqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\queries\\getusersbyorganization\\getusersbyorganizationquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\queries\\getusersbyorganization\\getusersbyorganizationquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\users\\queries\\getusersbyorganization\\getusersbyorganizationqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\users\\queries\\getusersbyorganization\\getusersbyorganizationqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\entities\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\entities\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\entities\\organization.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\entities\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\interfaces\\iorganizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\interfaces\\iorganizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\interfaces\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\interfaces\\irolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\persistence\\configurations\\organizationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\configurations\\organizationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\configurations\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\persistence\\contexts\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\contexts\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\persistence\\contexts\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\contexts\\applicationdbcontextfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\persistence\\repositories\\organizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\repositories\\organizationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\persistence\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\repositories\\rolerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\persistence\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|c:\\src\\usermanagement\\src\\presentation\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|solutionrelative:src\\presentation\\controllers\\apicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|c:\\src\\usermanagement\\src\\presentation\\controllers\\organizationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|solutionrelative:src\\presentation\\controllers\\organizationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|c:\\src\\usermanagement\\src\\presentation\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|solutionrelative:src\\presentation\\controllers\\rolescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|c:\\src\\usermanagement\\src\\presentation\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|solutionrelative:src\\presentation\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|c:\\src\\usermanagement\\src\\presentation\\assemblyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|solutionrelative:src\\presentation\\assemblyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98EDD3DE-4EEA-470B-A9D4-2C7CB1666A24}|src\\WebAPI\\WebAPI.csproj|c:\\src\\usermanagement\\src\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98EDD3DE-4EEA-470B-A9D4-2C7CB1666A24}|src\\WebAPI\\WebAPI.csproj|solutionrelative:src\\webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|c:\\src\\usermanagement\\src\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{59B964D0-191E-4995-B031-AC199C929A50}|src\\Domain\\Domain.csproj|solutionrelative:src\\domain\\domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|c:\\src\\usermanagement\\src\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D1272E1C-5880-4E42-AFD0-265F5FBFD58F}|src\\Infrastructure\\Infrastructure.csproj|solutionrelative:src\\infrastructure\\infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|c:\\src\\usermanagement\\src\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F782699B-BCA3-4AB1-8800-BC51271EF261}|src\\Presentation\\Presentation.csproj|solutionrelative:src\\presentation\\presentation.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\common\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\common\\behaviors\\validationbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\common\\shared\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\common\\shared\\error.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\common\\shared\\organizationerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\common\\shared\\organizationerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\common\\shared\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\common\\shared\\result.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\common\\shared\\roleerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\common\\shared\\roleerrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\common\\shared\\usererrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\common\\shared\\usererrors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\common\\apppermissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\common\\apppermissions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\common\\predefinedroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\common\\predefinedroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\dtos\\organizationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\organizationdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\dtos\\organizationnodedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\organizationnodedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\dtos\\roledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\roledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\dtos\\userdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\userdetailsdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\dtos\\userlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\dtos\\userlistitemdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\updateorganization\\updateorganizationcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\updateorganization\\updateorganizationcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\updateorganization\\updateorganizationcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\updateorganization\\updateorganizationcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\updateorganization\\updateorganizationcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\updateorganization\\updateorganizationcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\deleteorganization\\deleteorganizationcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\deleteorganization\\deleteorganizationcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\deleteorganization\\deleteorganizationcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\deleteorganization\\deleteorganizationcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\deleteorganization\\deleteorganizationcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\deleteorganization\\deleteorganizationcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\createorganization\\createorganizationcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\createorganization\\createorganizationcommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\createorganization\\createorganizationcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\createorganization\\createorganizationcommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\commands\\createorganization\\createorganizationcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\commands\\createorganization\\createorganizationcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\queries\\getorganizations\\getorganizationsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\queries\\getorganizations\\getorganizationsquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\queries\\getorganizations\\getorganizationsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\queries\\getorganizations\\getorganizationsqueryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\queries\\getorganizationtree\\getorganizationtreequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\queries\\getorganizationtree\\getorganizationtreequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\organizations\\queries\\getorganizationtree\\getorganizationtreequeryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\organizations\\queries\\getorganizationtree\\getorganizationtreequeryhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\commands\\assignroletouser\\assignroletousercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\commands\\assignroletouser\\assignroletousercommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\commands\\assignroletouser\\assignroletouserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\commands\\assignroletouser\\assignroletouserhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\commands\\updaterole\\updaterolecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\commands\\updaterole\\updaterolecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\commands\\updaterole\\updaterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\commands\\updaterole\\updaterolecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\commands\\updaterole\\updaterolecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\commands\\updaterole\\updaterolecommandvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|c:\\src\\usermanagement\\src\\application\\role\\queries\\getavailablebyorgidroles\\getavailablebyorgidrquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5BEE5D73-0FFA-436C-ABDD-AE8078AAD1A9}|src\\Application\\Application.csproj|solutionrelative:src\\application\\role\\queries\\getavailablebyorgidroles\\getavailablebyorgidrquery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Presentation\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Presentation\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:55:58.246Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GetAvailableByOrgIdRQueryHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Queries\\GetAvailableByOrgIdRoles\\GetAvailableByOrgIdRQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Queries\\GetAvailableByOrgIdRoles\\GetAvailableByOrgIdRQueryHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Queries\\GetAvailableByOrgIdRoles\\GetAvailableByOrgIdRQueryHandler.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Queries\\GetAvailableByOrgIdRoles\\GetAvailableByOrgIdRQueryHandler.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:56:16.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GetAvailableRolesHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Queries\\GetAvailableRoles\\GetAvailableRolesHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Queries\\GetAvailableRoles\\GetAvailableRolesHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Queries\\GetAvailableRoles\\GetAvailableRolesHandler.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Queries\\GetAvailableRoles\\GetAvailableRolesHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:56:13.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GetAvailableRolesQuery.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Queries\\GetAvailableRoles\\GetAvailableRolesQuery.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Queries\\GetAvailableRoles\\GetAvailableRolesQuery.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Queries\\GetAvailableRoles\\GetAvailableRolesQuery.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Queries\\GetAvailableRoles\\GetAvailableRolesQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:56:12.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{004be353-6879-467c-9d1e-9ac23cdf6d49}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeleteUserCommandValidator.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommandValidator.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:48:14.02Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DeleteUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommandHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommandHandler.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T22:11:48.471Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DeleteUserCommand.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommand.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommand.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\DeleteUser\\DeleteUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:48:18.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateUserCommandValidator.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommandValidator.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T22:23:25.19Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CreateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommandHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommandHandler.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommandHandler.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwCwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:49:22.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CreateUserCommand.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommand.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommand.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\CreateUser\\CreateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:48:26.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UpdateUserCommand.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommand.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommand.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAABnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:40:18.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UpdateUserCommandHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommandHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommandHandler.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommandHandler.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAA1wBcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:17:55.737Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UpdateUserCommandValidator.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommandValidator.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Commands\\UpdateUser\\UpdateUserCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T14:22:09.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GetUserByIdQuery.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Queries\\GetUser\\GetUserByIdQuery.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Queries\\GetUser\\GetUserByIdQuery.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Queries\\GetUser\\GetUserByIdQuery.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Queries\\GetUser\\GetUserByIdQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:48:01.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "GetUserByIdQueryHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Queries\\GetUser\\GetUserByIdQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Queries\\GetUser\\GetUserByIdQueryHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Queries\\GetUser\\GetUserByIdQueryHandler.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Queries\\GetUser\\GetUserByIdQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:47:59.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GetUsersByOrganizationQuery.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Queries\\GetUsersByOrganization\\GetUsersByOrganizationQuery.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Queries\\GetUsersByOrganization\\GetUsersByOrganizationQuery.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Queries\\GetUsersByOrganization\\GetUsersByOrganizationQuery.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Queries\\GetUsersByOrganization\\GetUsersByOrganizationQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:12:53.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "GetUsersByOrganizationQueryHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Users\\Queries\\GetUsersByOrganization\\GetUsersByOrganizationQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Users\\Queries\\GetUsersByOrganization\\GetUsersByOrganizationQueryHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Users\\Queries\\GetUsersByOrganization\\GetUsersByOrganizationQueryHandler.cs",
+              "RelativeToolTip": "src\\Application\\Users\\Queries\\GetUsersByOrganization\\GetUsersByOrganizationQueryHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAzwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:40:40.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:11:06.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Entities\\Entity.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Entity.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Entities\\Entity.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Entity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:47:58.239Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Organization.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Entities\\Organization.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Organization.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Entities\\Organization.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Organization.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:48:13.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Entities\\Role.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\Role.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Entities\\Role.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\Role.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:48:25.518Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Entities\\User.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Entities\\User.cs",
+              "RelativeToolTip": "src\\Domain\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:47:36.382Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IOrganizationRepository.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Interfaces\\IOrganizationRepository.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\IOrganizationRepository.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Interfaces\\IOrganizationRepository.cs",
+              "RelativeToolTip": "src\\Domain\\Interfaces\\IOrganizationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:48:37.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IRoleRepository.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Interfaces\\IRoleRepository.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\IRoleRepository.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Interfaces\\IRoleRepository.cs",
+              "RelativeToolTip": "src\\Domain\\Interfaces\\IRoleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:48:42.76Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "src\\Domain\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:48:47.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "src\\Domain\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "src\\Domain\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:47:18.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrganizationConfiguration.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Configurations\\OrganizationConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\Configurations\\OrganizationConfiguration.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Configurations\\OrganizationConfiguration.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\Configurations\\OrganizationConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:46:36.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\Configurations\\UserConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:26:36.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Contexts\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\Contexts\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Contexts\\ApplicationDbContext.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\Contexts\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAowAEAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:46:20.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ApplicationDbContextFactory.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Contexts\\ApplicationDbContextFactory.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\Contexts\\ApplicationDbContextFactory.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Contexts\\ApplicationDbContextFactory.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\Contexts\\ApplicationDbContextFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:54:51.803Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAkwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:43:58.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\UnitOfWork.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\UnitOfWork.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\UnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:43:58.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:43:53.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ApiController.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Presentation\\Controllers\\ApiController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\ApiController.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Presentation\\Controllers\\ApiController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\ApiController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:43:49.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "OrganizationsController.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Presentation\\Controllers\\OrganizationsController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\OrganizationsController.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Presentation\\Controllers\\OrganizationsController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\OrganizationsController.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAvwB8AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:55:51.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RolesController.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Presentation\\Controllers\\RolesController.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\Controllers\\RolesController.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Presentation\\Controllers\\RolesController.cs",
+              "RelativeToolTip": "src\\Presentation\\Controllers\\RolesController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAIwBwAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:40:40.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RoleRepository.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Repositories\\RoleRepository.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\Repositories\\RoleRepository.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Repositories\\RoleRepository.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\Repositories\\RoleRepository.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA3wAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:44:09.785Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrganizationRepository.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Repositories\\OrganizationRepository.cs",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Persistence\\Repositories\\OrganizationRepository.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Persistence\\Repositories\\OrganizationRepository.cs",
+              "RelativeToolTip": "src\\Infrastructure\\Persistence\\Repositories\\OrganizationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:44:19.636Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AssemblyReference.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Presentation\\AssemblyReference.cs",
+              "RelativeDocumentMoniker": "src\\Presentation\\AssemblyReference.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Presentation\\AssemblyReference.cs",
+              "RelativeToolTip": "src\\Presentation\\AssemblyReference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:54:06.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Application",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Application.csproj",
+              "RelativeDocumentMoniker": "src\\Application\\Application.csproj",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Application.csproj",
+              "RelativeToolTip": "src\\Application\\Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-05T21:51:58.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "Domain",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Domain\\Domain.csproj",
+              "RelativeDocumentMoniker": "src\\Domain\\Domain.csproj",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Domain\\Domain.csproj",
+              "RelativeToolTip": "src\\Domain\\Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-05T21:51:54.309Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Presentation",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Presentation\\Presentation.csproj",
+              "RelativeDocumentMoniker": "src\\Presentation\\Presentation.csproj",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Presentation\\Presentation.csproj",
+              "RelativeToolTip": "src\\Presentation\\Presentation.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-05T21:51:47.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "OrganizationErrors.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\OrganizationErrors.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\Shared\\OrganizationErrors.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\OrganizationErrors.cs",
+              "RelativeToolTip": "src\\Application\\Common\\Shared\\OrganizationErrors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:52:25.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Result.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\Result.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\Shared\\Result.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\Result.cs",
+              "RelativeToolTip": "src\\Application\\Common\\Shared\\Result.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:52:26.65Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RoleErrors.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\RoleErrors.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\Shared\\RoleErrors.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\RoleErrors.cs",
+              "RelativeToolTip": "src\\Application\\Common\\Shared\\RoleErrors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:52:27.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "PredefinedRoles.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Common\\PredefinedRoles.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\PredefinedRoles.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Common\\PredefinedRoles.cs",
+              "RelativeToolTip": "src\\Application\\Common\\PredefinedRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:29:09.108Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "OrganizationDto.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\DTOs\\OrganizationDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\OrganizationDto.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\DTOs\\OrganizationDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\OrganizationDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:09:02.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\WebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "src\\WebAPI\\Program.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\WebAPI\\Program.cs",
+              "RelativeToolTip": "src\\WebAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:57:09.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "OrganizationNodeDto.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\DTOs\\OrganizationNodeDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\OrganizationNodeDto.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\DTOs\\OrganizationNodeDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\OrganizationNodeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:50.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Infrastructure.csproj",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Infrastructure\\Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\Infrastructure\\Infrastructure.csproj",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Infrastructure\\Infrastructure.csproj",
+              "RelativeToolTip": "src\\Infrastructure\\Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-04T13:44:04.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "UserErrors.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\UserErrors.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\Shared\\UserErrors.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\UserErrors.cs",
+              "RelativeToolTip": "src\\Application\\Common\\Shared\\UserErrors.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:50:02.3Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Error.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\Error.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\Shared\\Error.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Common\\Shared\\Error.cs",
+              "RelativeToolTip": "src\\Application\\Common\\Shared\\Error.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:52:24.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ValidationBehavior.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "RelativeToolTip": "src\\Application\\Common\\Behaviors\\ValidationBehavior.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAewBQAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T23:33:26.118Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "RoleDto.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\DTOs\\RoleDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\RoleDto.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\DTOs\\RoleDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\RoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:48.836Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "UserDetailsDto.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\DTOs\\UserDetailsDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\UserDetailsDto.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\DTOs\\UserDetailsDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\UserDetailsDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:47.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "UserListItemDto.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\DTOs\\UserListItemDto.cs",
+              "RelativeDocumentMoniker": "src\\Application\\DTOs\\UserListItemDto.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\DTOs\\UserListItemDto.cs",
+              "RelativeToolTip": "src\\Application\\DTOs\\UserListItemDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:39.988Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "UpdateOrganizationCommandHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommandHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommandHandler.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommandHandler.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:57:20.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "AppPermissions.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Common\\AppPermissions.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Common\\AppPermissions.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Common\\AppPermissions.cs",
+              "RelativeToolTip": "src\\Application\\Common\\AppPermissions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T13:56:47.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "UpdateOrganizationCommand.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommand.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommand.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:32.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "DeleteOrganizationCommandValidator.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommandValidator.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:31.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "UpdateOrganizationCommandValidator.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommandValidator.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\UpdateOrganization\\UpdateOrganizationCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T13:03:33.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "DeleteOrganizationCommandHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommandHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommandHandler.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:31.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "DeleteOrganizationCommand.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommand.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommand.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\DeleteOrganization\\DeleteOrganizationCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:30.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "CreateOrganizationCommandValidator.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommandValidator.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:29.075Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "CreateOrganizationCommand.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommand.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommand.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:27.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "GetOrganizationsQuery.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Queries\\GetOrganizations\\GetOrganizationsQuery.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Queries\\GetOrganizations\\GetOrganizationsQuery.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Queries\\GetOrganizations\\GetOrganizationsQuery.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Queries\\GetOrganizations\\GetOrganizationsQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:23.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "GetOrganizationsQueryHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Queries\\GetOrganizations\\GetOrganizationsQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Queries\\GetOrganizations\\GetOrganizationsQueryHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Queries\\GetOrganizations\\GetOrganizationsQueryHandler.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Queries\\GetOrganizations\\GetOrganizationsQueryHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:22.196Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "GetOrganizationTreeQuery.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Queries\\GetOrganizationTree\\GetOrganizationTreeQuery.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Queries\\GetOrganizationTree\\GetOrganizationTreeQuery.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Queries\\GetOrganizationTree\\GetOrganizationTreeQuery.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Queries\\GetOrganizationTree\\GetOrganizationTreeQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:20.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "CreateOrganizationCommandHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommandHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommandHandler.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Commands\\CreateOrganization\\CreateOrganizationCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:57:20.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AssignRoleToUserCommand.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\AssignRoleToUser\\AssignRoleToUserCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Commands\\AssignRoleToUser\\AssignRoleToUserCommand.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\AssignRoleToUser\\AssignRoleToUserCommand.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Commands\\AssignRoleToUser\\AssignRoleToUserCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:14.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "UpdateRoleCommand.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommand.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommand.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommand.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:09.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "UpdateRoleCommandHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommandHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommandHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommandHandler.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommandHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:07.355Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "UpdateRoleCommandValidator.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommandValidator.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommandValidator.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommandValidator.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Commands\\UpdateRole\\UpdateRoleCommandValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T21:49:06.084Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "GetOrganizationTreeQueryHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Queries\\GetOrganizationTree\\GetOrganizationTreeQueryHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Organizations\\Queries\\GetOrganizationTree\\GetOrganizationTreeQueryHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Organizations\\Queries\\GetOrganizationTree\\GetOrganizationTreeQueryHandler.cs",
+              "RelativeToolTip": "src\\Application\\Organizations\\Queries\\GetOrganizationTree\\GetOrganizationTreeQueryHandler.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:57:20.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AssignRoleToUserHandler.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\AssignRoleToUser\\AssignRoleToUserHandler.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Commands\\AssignRoleToUser\\AssignRoleToUserHandler.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Commands\\AssignRoleToUser\\AssignRoleToUserHandler.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Commands\\AssignRoleToUser\\AssignRoleToUserHandler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAnwCEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T15:39:51.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "GetAvailableByOrgIdRQuery.cs",
+              "DocumentMoniker": "C:\\src\\UserManagement\\src\\Application\\Role\\Queries\\GetAvailableByOrgIdRoles\\GetAvailableByOrgIdRQuery.cs",
+              "RelativeDocumentMoniker": "src\\Application\\Role\\Queries\\GetAvailableByOrgIdRoles\\GetAvailableByOrgIdRQuery.cs",
+              "ToolTip": "C:\\src\\UserManagement\\src\\Application\\Role\\Queries\\GetAvailableByOrgIdRoles\\GetAvailableByOrgIdRQuery.cs",
+              "RelativeToolTip": "src\\Application\\Role\\Queries\\GetAvailableByOrgIdRoles\\GetAvailableByOrgIdRQuery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T20:58:21.15Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
